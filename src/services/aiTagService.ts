@@ -19,8 +19,6 @@ function createOpenRouterClient() {
 
 
 
-
-
 export async function generateNoteMeta(noteText: string): Promise<string> {
   const llm = createOpenRouterClient();
 
